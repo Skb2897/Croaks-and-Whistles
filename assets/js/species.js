@@ -22,6 +22,7 @@ function renderSpecies(sp, cfg) {
     const photo = document.getElementById('species-photo');
     photo.src = sp.image;
     photo.alt = `${sp.genus} ${sp.species}`;
+    document.getElementById('photo-credit').textContent = sp.image_credit ? `Photo: ${sp.image_credit}` : '';
     document.getElementById('photo-section').style.display = '';
   }
 

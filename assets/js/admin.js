@@ -119,7 +119,7 @@ function renderList() {
 }
 
 function clearForm() {
-  ['family', 'accession', 'genus', 'species', 'authority', 'common', 'slug', 'identification', 'habitat']
+  ['family', 'accession', 'genus', 'species', 'authority', 'common', 'slug', 'identification', 'habitat', 'credit']
     .forEach((id) => { document.getElementById('f-' + id).value = ''; });
   document.getElementById('audio-current').textContent = '';
   state.pendingAudioFile = null;
@@ -147,6 +147,7 @@ function selectSpecies(slug) {
   document.getElementById('f-slug').value = sp.slug || '';
   document.getElementById('f-identification').value = sp.identification || '';
   document.getElementById('f-habitat').value = sp.habitat || '';
+  document.getElementById('f-credit').value = sp.image_credit || '';
   if (sp.image) document.getElementById('image-current').textContent = `Current file: ${sp.image}`;
   if (sp.audio) {
     document.getElementById('audio-current').textContent = `Current file: ${sp.audio}`;
@@ -198,6 +199,7 @@ function collectFormValues() {
     common_name: document.getElementById('f-common').value.trim(),
     identification: document.getElementById('f-identification').value.trim(),
     habitat: document.getElementById('f-habitat').value.trim(),
+    image_credit: document.getElementById('f-credit').value.trim(),
   };
 }
 
