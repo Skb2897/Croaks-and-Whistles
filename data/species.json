@@ -16,7 +16,9 @@
       "common_name": "Malabar Tree Toad",
       "identification": "Warty Skin\nTrunkated finger and toe tips\nGolden iris interspersed with black lines",
       "habitat": "Arboreal: On trees branching along stream sides in moist-evergreen to deciduous forest.",
-      "audio": "assets/audio/pedostibes-tuberculosus.wav"
+      "audio": "assets/audio/pedostibes-tuberculosus.wav",
+      "image_credit": "",
+      "image": "assets/images/pedostibes-tuberculosus.png"
     },
     {
       "slug": "micrixalus-kottigeharensis",
