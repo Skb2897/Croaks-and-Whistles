@@ -123,6 +123,8 @@ function clearForm() {
     .forEach((id) => { document.getElementById('f-' + id).value = ''; });
   document.getElementById('audio-current').textContent = '';
   state.pendingAudioFile = null;
+  document.getElementById('f-image').value = '';
+  document.getElementById('image-current').textContent = '';
   const vizContainer = document.getElementById('audio-viz-container');
   vizContainer.innerHTML = '';
 }
@@ -145,6 +147,7 @@ function selectSpecies(slug) {
   document.getElementById('f-slug').value = sp.slug || '';
   document.getElementById('f-identification').value = sp.identification || '';
   document.getElementById('f-habitat').value = sp.habitat || '';
+  if (sp.image) document.getElementById('image-current').textContent = `Current file: ${sp.image}`;
   if (sp.audio) {
     document.getElementById('audio-current').textContent = `Current file: ${sp.audio}`;
     const vizContainer = document.getElementById('audio-viz-container');
@@ -229,7 +232,19 @@ async function saveSpecies(evt) {
       audioPath = path;
     }
 
-    const entry = Object.assign({}, values, { audio: audioPath || '' });
+    let imagePath = existing ? existing.image || '' : '';
+    const image = document.getElementById('f-image').files[0];
+    if (image) {
+      setSaveStatus('Uploading photo\u2026');
+      const ext = (image.name.split('.').pop() || 'jpg').toLowerCase();
+      const path = `assets/images/${values.slug}.${ext}`;
+      const old = await ghGetFile(path);
+      await ghPutFile(path, arrayBufferToBase64(await image.arrayBuffer()), `Add/update photo for ${values.slug}`,
+        old ? old.sha : undefined);
+      imagePath = path;
+    }
+
+    const entry = Object.assign({}, existing, values, { audio: audioPath || '', image: imagePath });
 
     if (state.isNew) {
       if (state.catalog.species.some((s) => s.slug === entry.slug)) {

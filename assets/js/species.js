@@ -18,6 +18,13 @@ function renderSpecies(sp, cfg) {
   commonEl.textContent = sp.common_name || '';
   commonEl.style.display = sp.common_name ? '' : 'none';
 
+  if (sp.image) {
+    const photo = document.getElementById('species-photo');
+    photo.src = sp.image;
+    photo.alt = `${sp.genus} ${sp.species}`;
+    document.getElementById('photo-section').style.display = '';
+  }
+
   // Call / player / visualizations
   const callSection = document.getElementById('call-card');
   if (sp.audio) {
