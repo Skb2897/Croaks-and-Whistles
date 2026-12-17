@@ -66,7 +66,9 @@
       "common_name": "Bi-coloured frog",
       "identification": "Reddish brown Iris; Large Tympanum; Strong fold from eye to shoulder; Back yellow, sides brown",
       "habitat": "On land- forest floor, leaf litter, tree base, stream sides, dam backwaters",
-      "audio": "assets/audio/clinotarsus-curtipes.wav"
+      "audio": "assets/audio/clinotarsus-curtipes.wav",
+      "image_credit": "Gururaja KV",
+      "image": "assets/images/clinotarsus-curtipes.png"
     },
     {
       "slug": "indirana-semipalmata",
