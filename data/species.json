@@ -101,7 +101,8 @@
       "identification": "These are small sized frog with narrow, pointed mouth\nThey are named after the Soliga community \nCan be found in and around the southern Western ghats",
       "habitat": "Terrestrial",
       "audio": "assets/audio/microhyla-sholigari.wav",
-      "image": "assets/images/microhyla-sholigari.jpg"
+      "image": "assets/images/microhyla-sholigari.jpg",
+      "image_credit": "David Raju"
     },
     {
       "slug": "nyctibatrachus-kempholeyensis",
