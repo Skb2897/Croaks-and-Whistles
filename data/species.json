@@ -115,6 +115,19 @@
       "habitat": "Marsh and swamps",
       "audio": "assets/audio/nyctibatrachus-kempholeyensis.wav",
       "image": "assets/images/nyctibatrachus-kempholeyensis.jpeg"
+    },
+    {
+      "slug": "hylarana-indica",
+      "family": "Ranidae",
+      "accession": "Ran_01",
+      "genus": "Hylarana",
+      "species": "indica",
+      "authority": "Biju et al., 2014",
+      "common_name": "Indian golden-backed frog",
+      "identification": "A small sized frog from one of the India’s ancient frog lineages \nEndemic to Western ghats\nThey blend seamlessly into its habitat, but the distinct tonal calls gives it away",
+      "habitat": "Forest edges, wetlands next to wooded areas",
+      "audio": "assets/audio/hylarana-indica.wav",
+      "image": "assets/images/hylarana-indica.jpeg"
     }
   ]
 }
