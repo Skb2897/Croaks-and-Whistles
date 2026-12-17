@@ -102,6 +102,19 @@
       "habitat": "Terrestrial",
       "audio": "assets/audio/microhyla-sholigari.wav",
       "image": "assets/images/microhyla-sholigari.jpg"
+    },
+    {
+      "slug": "nyctibatrachus-kempholeyensis",
+      "family": "Nyctibatrachidae",
+      "accession": "",
+      "genus": "Nyctibatrachus",
+      "species": "kempholeyensis",
+      "authority": "Rao, 1937",
+      "common_name": "Kempholey Night Frog",
+      "identification": "A small sized frog from one of the India’s ancient frog lineages \nEndemic to Western ghats\nThey blend seamlessly into its habitat, but the distinct tonal calls gives it away",
+      "habitat": "Marsh and swamps",
+      "audio": "assets/audio/nyctibatrachus-kempholeyensis.wav",
+      "image": "assets/images/nyctibatrachus-kempholeyensis.jpeg"
     }
   ]
 }
