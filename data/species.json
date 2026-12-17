@@ -115,7 +115,8 @@
       "identification": "A small sized frog from one of the India’s ancient frog lineages \nEndemic to Western ghats\nThey blend seamlessly into its habitat, but the distinct tonal calls gives it away",
       "habitat": "Marsh and swamps",
       "audio": "assets/audio/nyctibatrachus-kempholeyensis.wav",
-      "image": "assets/images/nyctibatrachus-kempholeyensis.jpeg"
+      "image": "assets/images/nyctibatrachus-kempholeyensis.jpeg",
+      "image_credit": "Aravind CK"
     },
     {
       "slug": "hylarana-indica",
