@@ -58,7 +58,9 @@
       "common_name": "Coorg Yellow Bush Frog",
       "identification": "Blue ring around the eye; small frog, males measuring 24–29 mm ; The dominant colour form is yellowish brown with light-brownish lines or light-yellowish with discontinuous light-brown lines",
       "habitat": "Arboreal: Bushes, commonly found in disturbed habitats, near coffee plantations adjacent to primary forests and waysides.",
-      "audio": "assets/audio/raorchestes-luteolus.wav"
+      "audio": "assets/audio/raorchestes-luteolus.wav",
+      "image_credit": "",
+      "image": "assets/images/raorchestes-luteolus.png"
     },
     {
       "slug": "clinotarsus-curtipes",
