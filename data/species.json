@@ -2,7 +2,7 @@
   "config": {
     "site_title": "Frog Call Atlas",
     "site_subtitle": "A field catalog of anuran calls",
-    "base_url": "https://USERNAME.github.io/REPO-NAME",
+    "base_url": "https://skb2897.github.io/Croaks-and-Whistles",
     "note": "Update base_url once the repo is pushed and Pages is live -- the admin panel and tools/generate_qr_cards.py both read this value to build QR links."
   },
   "species": [
