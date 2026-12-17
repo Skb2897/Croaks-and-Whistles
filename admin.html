@@ -116,21 +116,11 @@ textarea { min-height:120px; resize:vertical; }
                   <div id="audio-current" class="field-hint"></div>
                   <div id="audio-viz-container" class="viz-box"></div>
                 </div>
-                <form id="speciesForm" enctype="multipart/form-data">
-  <label>Species Name</label><br>
-  <input type="text" name="speciesName" required><br><br>
-
-  <label>Audio File</label><br>
-  <input type="file" name="audioFile" accept="audio/*" required><br><br>
-
-  <label>Image File</label><br>
-  <input type="file" name="imageFile" accept="image/*" required><br><br>
-
-  <label>Description</label><br>
-  <textarea name="description" required></textarea><br><br>
-
-  <button type="submit">Save Species</button>
-</form>
+                <div class="field span-2">
+                  <span class="label">Photo</span>
+                  <input id="f-image" type="file" accept="image/*">
+                  <div id="image-current" class="field-hint"></div>
+                </div>
                 <div class="field span-2">
                   <span class="label">QR preview</span>
                   <div class="qr-box">
@@ -171,18 +161,6 @@ textarea { min-height:120px; resize:vertical; }
 
 <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.0/build/qrcode.js"></script>
 <script src="assets/js/util.js"></script>
-<script>
-const form = document.getElementById("speciesForm");
-
-form.addEventListener("submit", (e) => {
-  e.preventDefault();
-
-  const data = new FormData(form);
-
-  console.log("speciesName:", data.get("speciesName"));
-  console.log("imageFile:", data.get("imageFile"));
-});
-</script>
 <script src="assets/js/audio-viz.js"></script>
 <script src="assets/js/admin.js"></script>
 </body>
