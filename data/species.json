@@ -84,7 +84,9 @@
       "common_name": "Half-webbed Leaping Frog",
       "identification": "Medium-sized leaping frogs endemic to the Western Ghats. \nThe hind-limbs have reduced webbing compared to its congeners.\nThey have a prominent tympanum.\nThey have semi-terrestrial tadpoles.",
       "habitat": "Leaf litter and Rocky surfaces often with film of water.",
-      "audio": "assets/audio/indirana-semipalmata.wav"
+      "audio": "assets/audio/indirana-semipalmata.wav",
+      "image_credit": "",
+      "image": "assets/images/indirana-semipalmata.png"
     },
     {
       "slug": "minervarya-sahyadris",
