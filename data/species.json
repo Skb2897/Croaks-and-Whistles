@@ -30,7 +30,9 @@
       "common_name": "Kottigehara Dancing Frog",
       "identification": "Extremely small; males are 22–24 mm, while females are slightly larger at 28–33 mm.\nStream-lined body with pointed snout.",
       "habitat": "Fast-flowing streams in primary and secondary forests.",
-      "audio": "assets/audio/micrixalus-kottigeharensis.wav"
+      "audio": "assets/audio/micrixalus-kottigeharensis.wav",
+      "image_credit": "",
+      "image": "assets/images/micrixalus-kottigeharensis.png"
     },
     {
       "slug": "nyctibatrachus-jog",
